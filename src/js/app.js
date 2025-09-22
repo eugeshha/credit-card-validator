@@ -1,11 +1,11 @@
-// TODO: write code here
+import CardValidator from './cardValidator.js';
 
-// comment this to pass build
-const unusedVariable = "variable";
+let validator;
 
-// for demonstration purpose only
-export default function demo(value) {
-  return `Demo: ${value}`;
+function initApp() {
+  validator = new CardValidator();
 }
 
-console.log("app.js included");
+document.addEventListener('DOMContentLoaded', initApp);
+
+console.log('Credit Card Validator loaded');

@@ -4,10 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Document</title>
+  <title>Credit Card Validator</title>
 </head>
 <body>
-<h1>Hello, from Netology!</h1>
-<img src="img/netology.svg" alt="Netology Logo">
+  <div class="container">
+    <h1>Credit Card Validator</h1>
+    <div class="card-form">
+      <div class="card-logos">
+        <img src="./img/visa.png" alt="Visa" class="card-logo" data-type="visa">
+        <img src="./img/mastercard.png" alt="MasterCard" class="card-logo" data-type="mastercard">
+        <img src="./img/amex.png" alt="American Express" class="card-logo" data-type="amex">
+        <img src="./img/mir.png" alt="Мир" class="card-logo" data-type="mir">
+      </div>
+      
+      <div class="input-container">
+        <input 
+          type="text" 
+          id="cardInput" 
+          placeholder="Enter card number" 
+          maxlength="19"
+          autocomplete="cc-number"
+        >
+        <div id="validation-result" class="validation-result"></div>
+      </div>
+      
+      <div class="test-cards">
+        <h3>Тестовые карты для проверки:</h3>
+        <div class="test-card-list">
+          <div class="test-card">
+            <strong>Visa:</strong> 4532015112830366
+          </div>
+          <div class="test-card">
+            <strong>MasterCard:</strong> 5555555555554444
+          </div>
+          <div class="test-card">
+            <strong>American Express:</strong> 378282246310005
+          </div>
+          <div class="test-card">
+            <strong>Мир:</strong> 2200000000000004
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </body>
 </html>

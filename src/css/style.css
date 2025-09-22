@@ -1,3 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    color: #999;
+    margin: 0;
+    padding: 20px;
+    font-family: 'Arial', sans-serif;
+    background: white;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin: 0 0 20px 0;
+    color: #333;
+    font-size: 24px;
+}
+
+h3 {
+    margin: 20px 0 10px 0;
+    color: #555;
+    font-size: 16px;
+}
+
+.card-form {
+    padding: 0;
+}
+
+.card-logos {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.card-logo {
+    width: 50px;
+    height: 32px;
+    object-fit: contain;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 2px;
+    background: #f9f9f9;
+    transition: all 0.2s ease;
+    opacity: 0.5;
+}
+
+.card-logo.active {
+    border-color: #007bff;
+    background: #e3f2fd;
+    opacity: 1;
+}
+
+.card-logo.valid {
+    border-color: #28a745;
+    background: #d4edda;
+}
+
+.card-logo.invalid {
+    border-color: #dc3545;
+    background: #f8d7da;
+}
+
+.input-container {
+    margin-bottom: 20px;
+}
+
+#cardInput {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color 0.2s ease;
+    letter-spacing: 1px;
+    font-family: 'Courier New', monospace;
+}
+
+#cardInput:focus {
+    border-color: #007bff;
+}
+
+#cardInput.valid {
+    border-color: #28a745;
+    background-color: #f8fff8;
+}
+
+#cardInput.invalid {
+    border-color: #dc3545;
+    background-color: #fff8f8;
+}
+
+.validation-result {
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 4px;
+    font-weight: 500;
+    min-height: 20px;
+    transition: all 0.2s ease;
+}
+
+.validation-result.valid {
+    color: #28a745;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+}
+
+.validation-result.invalid {
+    color: #dc3545;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+
+.validation-result.empty {
+    display: none;
+}
+
+.test-cards {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 4px;
+    border: 1px solid #e9ecef;
+}
+
+.test-card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.test-card {
+    padding: 8px;
+    background: white;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+}
+
+.test-card strong {
+    color: #007bff;
+    margin-right: 10px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+    
+    .card-logo {
+        width: 40px;
+        height: 25px;
+    }
+    
+    h1 {
+        font-size: 20px;
+    }
 }
