@@ -7,23 +7,23 @@ const CARD_PATTERNS = {
   visa: {
     pattern: /^4/,
     length: [13, 16, 19],
-    name: 'Visa'
+    name: "Visa",
   },
   mir: {
     pattern: /^220[0-4]/,
     length: [16, 18, 19],
-    name: 'Мир'
+    name: "Мир",
   },
   mastercard: {
     pattern: /^5[1-5]|^2[2-7]/,
     length: [16],
-    name: 'MasterCard'
+    name: "MasterCard",
   },
   amex: {
     pattern: /^3[47]/,
     length: [15],
-    name: 'American Express'
-  }
+    name: "American Express",
+  },
 };
 
 /**
@@ -32,8 +32,8 @@ const CARD_PATTERNS = {
  * @returns {string|null} - тип карты или null если не определен
  */
 export function detectCardType(cardNumber) {
-  const digits = cardNumber.replace(/\D/g, '');
-  
+  const digits = cardNumber.replace(/\D/g, "");
+
   if (digits.length < 4) {
     return null;
   }
@@ -54,9 +54,9 @@ export function detectCardType(cardNumber) {
  * @returns {boolean} - true если длина подходит
  */
 export function isValidLength(cardNumber, cardType) {
-  const digits = cardNumber.replace(/\D/g, '');
+  const digits = cardNumber.replace(/\D/g, "");
   const config = CARD_PATTERNS[cardType];
-  
+
   if (!config) {
     return false;
   }

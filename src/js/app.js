@@ -1,11 +1,9 @@
-import CardValidator from './cardValidator.js';
-
-let validator;
+import CardValidator from "./cardValidator.js";
 
 function initApp() {
-  validator = new CardValidator();
+  new CardValidator();
 }
 
-document.addEventListener('DOMContentLoaded', initApp);
+document.addEventListener("DOMContentLoaded", initApp);
 
-console.log('Credit Card Validator loaded');
+console.log("Credit Card Validator loaded");

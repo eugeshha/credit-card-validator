@@ -5,8 +5,8 @@
  */
 export function validateLuhn(cardNumber) {
   // Удаляем все нецифровые символы
-  const digits = cardNumber.replace(/\D/g, '');
-  
+  const digits = cardNumber.replace(/\D/g, "");
+
   // Номер должен содержать от 13 до 19 цифр
   if (digits.length < 13 || digits.length > 19) {
     return false;
@@ -39,7 +39,7 @@ export function validateLuhn(cardNumber) {
  * @returns {string} - отформатированный номер
  */
 export function formatCardNumber(cardNumber) {
-  const digits = cardNumber.replace(/\D/g, '');
+  const digits = cardNumber.replace(/\D/g, "");
   const groups = digits.match(/.{1,4}/g) || [];
-  return groups.join(' ').substr(0, 19); // Максимум 16 цифр + 3 пробела
+  return groups.join(" ").substr(0, 19); // Максимум 16 цифр + 3 пробела
 }
