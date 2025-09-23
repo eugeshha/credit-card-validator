@@ -24,6 +24,11 @@ const CARD_PATTERNS = {
     length: [15],
     name: "American Express",
   },
+  discover: {
+    pattern: /^6(?:011|5)/,
+    length: [16, 19],
+    name: "Discover",
+  },
 };
 
 /**

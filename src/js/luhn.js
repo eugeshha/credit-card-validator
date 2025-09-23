@@ -41,5 +41,5 @@ export function validateLuhn(cardNumber) {
 export function formatCardNumber(cardNumber) {
   const digits = cardNumber.replace(/\D/g, "");
   const groups = digits.match(/.{1,4}/g) || [];
-  return groups.join(" ").substr(0, 19); // Максимум 16 цифр + 3 пробела
+  return groups.join(" ").substr(0, 23); // Максимум 19 цифр + 4 пробела
 }

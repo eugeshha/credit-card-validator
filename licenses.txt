@@ -1,0 +1,23 @@
+Используемые изображения:
+
+1. visa.png - Иконка Visa
+   Источник: https://www.freepik.com/icon/card_16174583
+   Лицензия: Freepik License
+
+2. mastercard.png - Иконка MasterCard
+   Источник: https://www.freepik.com/icon/card_16174534
+   Лицензия: Freepik License
+
+3. amex.png - Логотип American Express
+   Источник: https://www.americanexpress.com/
+   Лицензия: Торговая марка American Express Company
+
+4. mir.png - Иконка Мир
+   Источник: https://icons8.ru/icon/59239/мир
+   Лицензия: Icons8 License
+
+5. discover.png - Иконка Discover
+   Источник: https://www.freepik.com/icon/discover_349230
+   Лицензия: Freepik License
+
+Все изображения используются в соответствии с условиями лицензий соответствующих источников.

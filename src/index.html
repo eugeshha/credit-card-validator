@@ -15,16 +15,17 @@
         <img src="./img/mastercard.png" alt="MasterCard" class="card-logo" data-type="mastercard">
         <img src="./img/amex.png" alt="American Express" class="card-logo" data-type="amex">
         <img src="./img/mir.png" alt="Мир" class="card-logo" data-type="mir">
+        <img src="./img/discover.png" alt="Discover" class="card-logo" data-type="discover">
       </div>
       
       <div class="input-container">
-        <input 
-          type="text" 
-          id="cardInput" 
-          placeholder="Enter card number" 
-          maxlength="19"
-          autocomplete="cc-number"
-        >
+            <input 
+              type="text" 
+              id="cardInput" 
+              placeholder="Enter card number" 
+              maxlength="23"
+              autocomplete="cc-number"
+            >
         <div id="validation-result" class="validation-result"></div>
       </div>
       
@@ -32,7 +33,10 @@
         <h3>Тестовые карты для проверки:</h3>
         <div class="test-card-list">
           <div class="test-card">
-            <strong>Visa:</strong> 4532015112830366
+            <strong>Visa (16):</strong> 4532015112830366
+          </div>
+          <div class="test-card">
+            <strong>Visa (19):</strong> 4916850906471258337
           </div>
           <div class="test-card">
             <strong>MasterCard:</strong> 5555555555554444
@@ -42,6 +46,9 @@
           </div>
           <div class="test-card">
             <strong>Мир:</strong> 2200000000000004
+          </div>
+          <div class="test-card">
+            <strong>Discover (19):</strong> 6011848387114475955
           </div>
         </div>
       </div>
